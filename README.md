@@ -34,6 +34,12 @@ Every answer is grounded in retrieved passages with source citations (document, 
 | `report_answer_issue` | Flag a wrong or unsupported answer for correction |
 | `about_reecopedia` | What Reecopedia is, who runs it, privacy policy |
 
+## MCP server status
+
+[![AptLynx MCP status](https://aptlynx.net/badge/eco.reeco/reecopedia.svg)](https://aptlynx.net/servers/eco.reeco/reecopedia)
+
+External MCP check by AptLynx. Click for the last check date and details.
+
 ## Connect
 
 **Claude (claude.ai / Desktop)** — Settings → Connectors → *Add custom connector* → URL `https://ia.reeco.eco/mcp`
