@@ -27,7 +27,8 @@ Every answer is grounded in retrieved passages with source citations (document, 
 | Tool | Purpose |
 |---|---|
 | `search_eu_textile_regulations` | Main search over the regulatory corpus, returns cited passages |
-| `search` / `fetch` | Same corpus in the deep-research format (search by query, fetch full document page by id) |
+| `search` | Search the regulatory corpus and return cited results with identifiers for `fetch`. |
+| `fetch` | Retrieve the original source text for an identifier returned by `search` or `document_outline`. |
 | `document_outline` | Table of contents of one document, to navigate a long act or standard |
 | `list_corpus_documents` | List available corpus documents, optionally filtered by title |
 | `find_exact_text` | Locate a literal string (e.g. an article number or defined term) inside one document |
