@@ -38,8 +38,10 @@ Every answer is grounded in retrieved passages with source citations (document, 
 ## MCP server status
 
 [![AptLynx MCP status](https://aptlynx.net/badge/eco.reeco/reecopedia.svg)](https://aptlynx.net/servers/eco.reeco/reecopedia)
+[![HostedMCP checks](https://api.hostedmcp.org/v1/badge/server/reeco/reecopedia.svg)](https://hostedmcp.org/servers/reeco/reecopedia/checks)
 
 External MCP check by AptLynx. Click for the last check date and details.
+HostedMCP live checks score for the [reeco/reecopedia](https://hostedmcp.org/servers/reeco/reecopedia) listing.
 
 ## Connect
 
